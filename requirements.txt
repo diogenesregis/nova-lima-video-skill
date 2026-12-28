@@ -1,0 +1,6 @@
+numpy
+pillow
+scipy
+keyring
+opencv-python-headless>=4.9,<5
+faster-whisper
